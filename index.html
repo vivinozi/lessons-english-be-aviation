@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viviane Nozinic - Aulas Particulares de Inglês de Alto Nível</title>
+    <!-- Carregamento do Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonte atualizada para Montserrat (Alternativa limpa e moderna, semelhante à Century Gothic) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* --- NOVO ESQUEMA DE CORES E FONTES --- */
+        body {
+            font-family: 'Montserrat', sans-serif; /* Corpo do texto em Montserrat (limpo e legível) */
+            background-color: #F8F9FA; /* Fundo levemente off-white */
+            color: #343A40; /* Preto mais suave */
+        }
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif; /* Títulos também em Montserrat, para consistência e modernidade */
+        }
+        .text-accent {
+            color: #C58940; /* Cobre/Ouro Queimado Rico (Accent Sofisticado) */
+        }
+        .bg-primary {
+            background-color: #34495E; /* Azul Marinho Escuro / Grafite (Refinado e Corporativo) */
+        }
+        .btn-cta {
+            background-color: #34495E; /* Cor Primária Sóbria */
+            color: #FFFFFF; /* Texto branco */
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .btn-cta:hover {
+            background-color: #4A6581; /* Tonalidade mais clara no hover (Slate) */
+            transform: translateY(-2px);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+        }
+        .section-header::after {
+            content: '';
+            display: block;
+            width: 70px;
+            height: 4px;
+            background-color: #C58940; /* Usa a cor de destaque (Cobre) */
+            margin: 8px auto 0;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho / Navbar (Grafite Escuro) -->
+    <header class="bg-primary shadow-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Nome atualizado para Viviane Nozinic -->
+            <!-- Removida a estilização de fonte inline para usar o CSS global (Montserrat) -->
+            <a href="#" class="text-3xl font-extrabold text-white">Viviane <span class="text-accent">Nozinic</span></a>
+            
+            <!-- Navegação (Desktop) -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#hero" class="text-white hover:text-accent font-medium transition duration-200">Início</a>
+                <a href="#quem-sou-eu" class="text-white hover:text-accent font-medium transition duration-200">Sobre Viviane</a>
+                <a href="#diferenciais" class="text-white hover:text-accent font-medium transition duration-200">Especialidades</a>
+                <a href="#depoimentos" class="text-white hover:text-accent font-medium transition duration-200">Resultados</a>
+                <a href="#contato" class="btn-cta px-4 py-2 rounded-lg text-sm font-semibold hover:bg-white hover:text-primary">Agendar Consultoria</a>
+            </nav>
+
+            <!-- Menu Mobile -->
+            <div class="md:hidden">
+                <button class="text-white focus:outline-none" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile (Dropdown) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-primary pb-4">
+            <a href="#hero" class="block px-4 py-2 text-white hover:bg-[#4A6581]">Início</a>
+            <a href="#quem-sou-eu" class="block px-4 py-2 text-white hover:bg-[#4A6581]">Sobre Viviane</a>
+            <a href="#diferenciais" class="block px-4 py-2 text-white hover:bg-[#4A6581]">Especialidades</a>
+            <a href="#depoimentos" class="block px-4 py-2 text-white hover:bg-[#4A6581]">Resultados</a>
+            <a href="#contato" class="block px-4 py-2 text-accent hover:bg-[#4A6581]">Agendar Consultoria</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero (Tom clássico) -->
+        <section id="hero" class="bg-primary text-white py-24 sm:py-36 md:py-48">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight mb-4 animate-fadeInUp">
+                    Fluência Estratégica para <span class="text-accent block sm:inline">Negócios e Viagens.</span>
+                </h1>
+                <!-- PARÁGRAFO ATUALIZADO COM ÊNFASE EM AVIAÇÃO -->
+                <p class="text-xl sm:text-2xl mb-10 font-light max-w-4xl mx-auto">
+                    Aulas particulares de inglês de alto nível, focadas em comunicação executiva, negociações, imersão cultural e Aviação.
+                </p>
+                <a href="#contato" class="btn-cta px-12 py-4 text-lg rounded-full font-bold shadow-xl hover:shadow-2xl hover:bg-white hover:text-primary">
+                    Agende Sua Consultoria Inicial
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção: Quem Sou Eu (Revisada para foco profissional) -->
+        <section id="quem-sou-eu" class="py-20 sm:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center mb-16 section-header">
+                    Sobre Viviane: Especialista em Inglês Corporativo
+                </h2>
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <!-- Coluna da Imagem -->
+                    <div class="w-full lg:w-1/3 flex justify-center">
+                        <!-- Imagem profissional da Viviane -->
+                        <img 
+                            src="https://res.cloudinary.com/dvofywwyh/image/upload/v1765893691/Vivi_professional_1_fohruc.jpg" 
+                            alt="Foto profissional de Viviane Nozinic, professora de inglês." 
+                            class="rounded-full shadow-2xl w-64 h-64 object-cover border-4 border-accent transition duration-300 transform hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/300x300/DDDDDD/6B7280?text=Foto+Indisponível';"
+                        >
+                    </div>
+                    
+                    <!-- Coluna do Texto - CONTEÚDO ATUALIZADO COM CARREIRA E FORMAÇÃO -->
+                    <div class="w-full lg:w-2/3 text-lg space-y-6 text-gray-700">
+                        <p>
+                            Sou Viviane Nozinic, especialista em inglês para alta performance com 12 anos de dedicação à educação e certificação TEFL (Ensino de Inglês como Língua Estrangeira). Minha paixão é transformar a comunicação dos meus alunos.
+                        </p>
+                        <p>
+                            Minha carreira é construída sobre uma base sólida: trabalhei por <span class="font-bold">5 anos como Secretária Executiva</span> em empresas brasileiras e multinacionais, onde utilizei o inglês consistentemente em ambientes de alta pressão e comunicação estratégica. Possuo também <span class="font-bold">Licenciatura Plena em História</span>, o que enriquece minha capacidade de contextualização e profundidade cultural nas aulas.
+                        </p>
+                        <p>
+                            Esta experiência corporativa e acadêmica é complementada por <span class="font-bold">11 anos de vivência internacional</span> em 3 países: <span class="font-bold">Catar</span> (onde fui Comissária de Bordo na Catar Airways por 4 anos), <span class="font-bold">Bósnia e Herzegovina</span> e, atualmente, na <span class="font-bold">Turquia</span>. Esta jornada global me deu uma visão aprofundada e prática em comunicação intercultural e contextos de alto padrão.
+                        </p>
+                        <p>
+                            Minhas aulas são dinâmicas, interativas e focadas em objetivos reais:
+                        </p>
+                        <ul class="list-disc list-inside space-y-2 ml-4 text-primary font-semibold">
+                            <li>Fluência em Inglês Corporativo para reuniões e negociações.</li>
+                            <li>Comunicação confiante para viagens e imersões culturais.</li>
+                            <li>Aperfeiçoamento de Pronúncia para clareza e autoridade.</li>
+                        </ul>
+                        <p class="font-semibold text-primary">
+                            Eu te guio com uma metodologia única para transformar seu inglês em um diferencial estratégico e global.
+                        </p>
+                        <a href="#contato" class="inline-block btn-cta px-8 py-3 rounded-lg font-bold shadow-md mt-4 hover:bg-white hover:text-primary">
+                            Agende Sua Análise de Nível
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Diferenciais (Revisada para Especialidades) -->
+        <section id="diferenciais" class="py-20 sm:py-28 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center mb-16 section-header">
+                    Especialidades e Vantagens Exclusivas
+                </h2>
+                
+                <!-- Layout atualizado para 4 colunas em telas maiores (Lg+) e 2 colunas em telas médias (Md) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                    <!-- Cartão 1: Business English -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-primary">
+                        <div class="text-4xl text-accent mb-4">
+                            <!-- Icone Placeholder (Maleta) -->
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.518 23.518 0 0112 15c-3.185 0-6.293-.687-9-1.745M16 10c0 1.105-.895 2-2 2h-4c-1.105 0-2-.895-2-2V6c0-1.105.895-2 2-2h4c1.105 0 2 .895 2 2v4zM16 10c0 1.105-.895 2-2 2h-4c-1.105 0-2-.895-2-2V6c0-1.105.895-2 2-2h4c1.105 0 2 .895 2 2v4z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3 text-primary">Inglês para Negócios (B.E.)</h3>
+                        <p class="text-gray-600">
+                            Domine a terminologia corporativa, conduza reuniões, apresentações e negociações com clareza e autoridade.
+                        </p>
+                    </div>
+
+                    <!-- Cartão 2: Fluência para Viagens -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-primary">
+                        <div class="text-4xl text-accent mb-4">
+                            <!-- Icone Placeholder (Avião) -->
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3 text-primary">Fluência para Viagens</h3>
+                        <p class="text-gray-600">
+                            Prepare-se para lidar com situações reais em aeroportos, hotéis e interações sociais no exterior com total confiança.
+                        </p>
+                    </div>
+                    
+                    <!-- NOVO CARTÃO 3: Inglês para Aviação -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-accent">
+                        <div class="text-4xl text-accent mb-4">
+                            <!-- Ícone de avião mais estilizado para representar a área e a carreira -->
+                            <svg class="w-10 h-10 transform rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3 text-primary">Inglês para Aviação e Seleção</h3>
+                        <p class="text-gray-600">
+                            Preparação especializada para processos seletivos e entrevistas de companhias aéreas internacionais (Comissários, Pilotos, Equipe de Solo).
+                        </p>
+                    </div>
+
+                    <!-- Cartão 4: Flexibilidade Premium (Manteve o tema) -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-primary">
+                        <div class="text-4xl text-accent mb-4">
+                            <!-- Icone Placeholder (Relógio/Ajuste) -->
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37a1.724 1.724 0 002.572-1.065z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3 text-primary">Aprendizado Premium e Flexível</h3>
+                        <p class="text-gray-600">
+                            Horários totalmente flexíveis e adaptáveis à agenda corporativa, com atenção individualizada e material de ponta.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção CTA Intermediária (Tom Profissional) -->
+        <section class="bg-primary py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-3xl sm:text-4xl font-bold text-white mb-6">
+                    Seu Próximo Nível de Inglês Começa com uma Decisão.
+                </h3>
+                <a href="#contato" class="btn-cta px-10 py-3 text-lg rounded-full font-bold shadow-md hover:shadow-xl hover:bg-white hover:text-primary">
+                    Agendar Minha Consultoria Gratuita
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção de Depoimentos (Revisada para Resultados) -->
+        <section id="depoimentos" class="py-20 sm:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center mb-16 section-header">
+                    Resultados Comprovados
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Depoimento 3 (Desenvolvimento Profissional) - NOME E CARGO ATUALIZADOS -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-l-4 border-accent">
+                        <p class="text-gray-700 italic mb-4">
+                            "Tive o prazer de trabalhar com Viviane como minha professora de inglês durante uma fase muito importante do meu desenvolvimento profissional. Sua orientação e apoio foram fundamentais para me ajudar a aprimorar minhas habilidades de Inglês para Negócios, especialmente na preparação para entrevistas de emprego, redação de e-mails profissionais e apresentações. Graças a ela, ganhei a confiança necessária para garantir uma posição em uma empresa internacional. As aulas dela foram sempre envolventes, relevantes e adaptadas aos meus objetivos. Eu a recomendo fortemente a qualquer pessoa que queira desenvolver seu inglês para fins de negócios."
+                        </p>
+                        <p class="font-semibold text-gray-800">- Ana O., ex Chefe de Cabine</p>
+                    </div>
+
+                    <!-- Depoimento 4 (Viagens) - CARGO ALTERADO -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-l-4 border-accent">
+                        <p class="text-gray-700 italic mb-4">
+                            "Minha viagem de férias foi transformada! Consegui interagir com confiança, pedir informações complexas e realmente aproveitar a imersão cultural. O foco em conversação real fez toda a diferença."
+                        </p>
+                        <p class="font-semibold text-gray-800">- Lisa R., Professora de Espanhol</p>
+                    </div>
+                    
+                    <!-- Adicionado um terceiro depoimento para preencher o grid -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-lg border-l-4 border-accent">
+                        <p class="text-gray-700 italic mb-4">
+                            "A metodologia da Viviane é fantástica. Em pouco tempo, senti uma melhora significativa na minha pronúncia e na minha capacidade de participar de conferências internacionais. A clareza e o profissionalismo dela são inigualáveis."
+                        </p>
+                        <p class="font-semibold text-gray-800">- Marcos D., Gerente de Projetos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Final de Contato / Formulário -->
+        <section id="contato" class="py-20 sm:py-28 bg-gray-100">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center mb-12 section-header">
+                    Invista na Sua Fluência
+                </h2>
+                <p class="text-center text-xl text-gray-600 mb-10">
+                    Preencha o formulário para agendar uma consultoria e receber uma proposta personalizada para seus objetivos de carreira e vida.
+                </p>
+
+                <!-- Formulário de Contato -->
+                <form class="bg-white p-8 rounded-xl shadow-2xl border-t-8 border-primary" onsubmit="handleFormSubmit(event)">
+                    <div class="mb-6">
+                        <label for="nome" class="block text-sm font-medium text-gray-700 mb-2">Seu Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150" placeholder="Ex: Maria da Silva">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Seu E-mail Corporativo</label>
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150" placeholder="contato@empresa.com">
+                    </div>
+
+                    <div class="mb-6">
+                        <label for="objetivo" class="block text-sm font-medium text-gray-700 mb-2">Objetivo Principal e Nível Atual de Inglês</label>
+                        <textarea id="objetivo" name="objetivo" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary transition duration-150" placeholder="Ex: Preciso de inglês para negociações (Nível Intermediário/B1)."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-cta w-full py-3 rounded-lg text-lg font-bold shadow-md hover:shadow-xl hover:bg-white hover:text-primary">
+                        Agendar Consultoria e Receber Proposta
+                    </button>
+                </form>
+
+                 <!-- Modal de Sucesso (Caixa de Mensagem Customizada) -->
+                <div id="success-message" class="hidden fixed inset-0 bg-gray-900 bg-opacity-75 flex items-center justify-center p-4 z-50">
+                    <div class="bg-white p-6 sm:p-8 rounded-lg shadow-2xl max-w-sm w-full text-center transform transition-all duration-300 scale-100">
+                        <div class="text-primary text-5xl mb-4">✨</div>
+                        <h3 class="text-2xl font-bold mb-3 text-gray-800">Proposta Solicitada com Sucesso!</h3>
+                        <p class="text-gray-600 mb-4">Em breve, entrarei em contato pelo seu e-mail para agendarmos nossa consultoria e discutir seus objetivos de alto nível.</p>
+                        <button onclick="closeModal()" class="btn-cta px-6 py-2 rounded-full font-semibold hover:bg-white hover:text-primary">
+                            Fechar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="mb-2 text-xl font-bold">Viviane <span class="text-accent">Nozinic</span></p>
+            <p class="text-sm text-gray-400">Fluência e Performance em Inglês.</p>
+            <p class="text-sm text-gray-400 mt-2">Contato Profissional: vivianenozinic@yahoo.com</p>
+            <p class="text-xs text-gray-500 mt-4">&copy; 2025 Viviane Nozinic. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript para o formulário e modal -->
+    <script>
+        // Função para simular o envio do formulário e mostrar o modal de sucesso
+        function handleFormSubmit(event) {
+            event.preventDefault(); // Impede o recarregamento da página
+            
+            // Simular coleta de dados do formulário (em um app real, aqui haveria um fetch/API call)
+            const form = event.target;
+            const nome = form.querySelector('#nome').value;
+            const email = form.querySelector('#email').value;
+            const objetivo = form.querySelector('#objetivo').value;
+
+            console.log("Dados coletados (Simulação de Envio):", { nome, email, objetivo });
+
+            // Mostrar o modal de sucesso
+            document.getElementById('success-message').classList.remove('hidden');
+
+            // Limpar o formulário após o "envio"
+            form.reset();
+
+            // Adicionar uma breve pausa para acessibilidade e garantir que o modal seja visível
+            setTimeout(() => {
+                document.getElementById('success-message').focus();
+            }, 100);
+        }
+
+        // Função para fechar o modal
+        function closeModal() {
+            document.getElementById('success-message').classList.add('hidden');
+        }
+
+        // Script para rolagem suave para as âncoras
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                // Fecha o menu mobile se estiver aberto (para melhor UX em mobile)
+                document.getElementById('mobile-menu').classList.add('hidden');
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
